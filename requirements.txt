@@ -1,0 +1,9 @@
+flask
+tensorflow
+scikit-learn
+librosa
+numpy
+soundfile
+scipy
+gunicorn
+joblib
